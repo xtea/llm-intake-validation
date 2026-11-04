@@ -2,7 +2,7 @@
 
     python3 -m fe.paper_tables_B > results/paper_tables_B.md
 
-Blocks are separated by lines `<<NAME>>`; doc/credit/drafts/paper4B_fill.py pastes them into the manuscript.
+Blocks are separated by lines `<<NAME>>`; paper/drafts/paper4B_fill.py pastes them into the manuscript.
 Numbers use the typographic minus (−) and the no-break space inside [lo, hi] as the manuscript does.
 Model set = fe.intake_report.MODELS (rows appear in that order).
 """
